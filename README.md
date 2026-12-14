@@ -1,77 +1,67 @@
-# Hi, I'm Surya Dev Tiwari 👋
+# Surya Dev Tiwari
 
-**Software Developer · Backend Engineering · Cloud & DevOps · Open Source**
+**I build software that turns ideas into working products.**
 
-I'm a final-year B.Tech Computer Science student at ITM Gwalior, India (2023–2027). I enjoy building practical software, designing backend services, and automating cloud infrastructure.
+I'm a software developer focused on backend engineering, full-stack applications, cloud infrastructure, and developer tools. I enjoy taking ownership of problems end to end: understanding the requirement, making architecture decisions, building the system, and improving it through iteration.
 
-Currently, I'm strengthening my software engineering fundamentals and preparing to contribute to open-source projects.
+I value clear engineering, practical execution, and products that solve real problems.
 
-## About me
-
-- 🎓 B.Tech in Computer Science and Engineering — ITM Gwalior
-- ☁️ Former Cloud Intern at AU Small Finance Bank
-- 🛠️ Interested in backend systems, cloud infrastructure, and developer tools
-- 🌱 Currently exploring open source and Google Summer of Code
-- ♟️ Gwalior Nodal Centre Zonal Chess Champion (2026)
-
-## Experience
-
-**Cloud Intern — AU Small Finance Bank**  
-*April 2026 – May 2026*
-
-- Worked on AWS infrastructure, networking, and automation.
-- Provisioned infrastructure with Terraform, including VPC peering and isolated RDS database networking.
-- Worked with highly available architectures using Application Load Balancers and Auto Scaling Groups.
-- Automated infrastructure provisioning and application deployment using GitLab CI/CD and self-hosted runners.
-
-## Selected projects
+## What I'm building
 
 ### [Radar](https://github.com/SuryaDev87/Radar)
-*A website intelligence and change-monitoring platform — in development.*
+**Website intelligence and change-monitoring platform**
 
-- Exploring focused website monitoring, change detection, and actionable alerts.
-- Built with Next.js, TypeScript, and a Python backend direction.
+Building a focused monitoring platform that tracks websites, identifies meaningful changes, and turns them into actionable signals. The current work is centered on the product foundation and dashboard; backend and monitoring services are being developed incrementally.
+
+**Stack:** Next.js · TypeScript · Tailwind CSS · Python · FastAPI · PostgreSQL
 
 ### [Cloud Compiler](https://github.com/SuryaDev87/aws-cloud-compiler)
-*A cloud-based code compilation platform.*
+**Browser-based code execution**
 
-- Built a platform for compiling and running user-submitted code in isolated Docker containers.
-- Hosted the application on AWS.
+A web code editor backed by a Java/Spring Boot service that runs Python, Java, and C++ programs through Docker containers.
+
+**Stack:** React · Vite · Monaco Editor · Spring Boot · Docker · AWS
 
 ### [Streamify](https://github.com/SuryaDev87/streamify78)
-*A real-time chat and video calling application.*
+**Real-time communication application**
 
-- Built with the MERN stack and Stream API.
-- Implemented JWT-based authentication and real-time communication features.
+A full-stack application for language-learning communities, combining chat, video calls, user onboarding, and friend discovery.
+
+**Stack:** React · Node.js · Express · MongoDB · Stream Chat · Stream Video
 
 ### [Roomform](https://github.com/SuryaDev87/roomform)
-*An AI-assisted room design project.*
+**AI-assisted interior redesign**
 
-- Explore the repository for implementation details and current capabilities.
+An application that transforms room photos into redesigned concepts, with style controls, before/after comparison, and a shareable gallery.
 
-## Technologies
+**Stack:** Next.js · React · TypeScript · Tailwind CSS · Replicate · Vercel Blob
 
-**Languages**  
-Python · JavaScript · TypeScript · Java (basic) · C++ (basic)
+## Engineering toolkit
 
-**Frontend**  
-React · Next.js · HTML · CSS · Tailwind CSS
+- **Languages:** Python, JavaScript, TypeScript, Java, C++
+- **Frontend:** React, Next.js, Vite, Tailwind CSS
+- **Backend:** FastAPI, Node.js, Express, Spring Boot, REST APIs
+- **Data:** PostgreSQL, MongoDB, MySQL
+- **Cloud & infrastructure:** AWS, Terraform, Docker, GitLab CI/CD
+- **Foundations:** Data structures and algorithms, OOP, DBMS, operating systems, computer networks
 
-**Backend & data**  
-FastAPI · Node.js · REST APIs · PostgreSQL · MySQL · MongoDB
+## Beyond code
 
-**Cloud & DevOps**  
-AWS · Terraform · Docker · GitLab CI/CD · Kubernetes (basics)
+- I enjoy taking initiative, coordinating work, and moving projects from idea to implementation.
+- Gwalior Nodal Centre Zonal Chess Champion — 2026.
+- Currently focused on deeper software engineering, open-source contributions, and building products with real users in mind.
 
-**Foundations**  
-Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks
+## Other work
+
+**College website and CMS — in development**
+
+Contributing to a full-stack college website/CMS project. The work includes a React frontend, FastAPI services, PostgreSQL, and role-based content management. This is an active development project, not a production launch.
 
 ## Connect
 
 - **Email:** [suryadevt08@gmail.com](mailto:suryadevt08@gmail.com)
 - **GitHub:** [@SuryaDev87](https://github.com/SuryaDev87)
-- **Location:** Gwalior, India
 
 ---
 
-*Always learning, building, and looking for meaningful problems to solve.*
+*Build with intent. Take ownership. Keep improving.*
