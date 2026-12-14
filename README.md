@@ -53,7 +53,7 @@ An application that transforms room photos into redesigned concepts, with style 
 
 ## Other work
 
-**College website and CMS — in development**
+**[College website and CMS project](https://github.com/SuryaDev87/ITM_Development_frontend) — in development**
 
 Contributing to a full-stack college website/CMS project. The work includes a React frontend, FastAPI services, PostgreSQL, and role-based content management. This is an active development project, not a production launch.
 
