@@ -32,6 +32,13 @@ A product in early development for tracking selected websites, detecting changes
 
 **Stack:** Next.js · TypeScript · Tailwind CSS · FastAPI (planned) · PostgreSQL (planned)
 
+### [ITM Gwalior Website & CMS](https://github.com/SuryaDev87/ITM_Development_frontend) · [Live site](https://www.itmgoi.in/)
+**A live institutional website backed by a content-management system.**
+
+A collaborative project for the Institute of Technology and Management, Gwalior. The public website is deployed at itmgoi.in. The repository contains the React frontend, FastAPI backend, PostgreSQL data layer, role-based content management, and deployment configuration.
+
+**Stack:** React · Vite · FastAPI · PostgreSQL · SQLAlchemy · Docker · nginx
+
 ### [Cloud Compiler](https://github.com/SuryaDev87/aws-cloud-compiler)
 **A browser-based environment for running code.**
 
@@ -60,6 +67,10 @@ A browser-based Three.js game with a procedural starfield, tunnel environments, 
 
 **Stack:** JavaScript · Three.js · Vite · WebGL
 
+## Additional experiments
+
+**[SmartShield](https://github.com/SuryaDev87/SmartShield)** — a notebook-based credit-card fraud classification exercise using under-sampling and logistic regression. It is an educational baseline, not a production fraud-detection system.
+
 ## Tools I use
 
 - **Languages:** TypeScript, JavaScript, Python, Java, C++
@@ -67,10 +78,6 @@ A browser-based Three.js game with a procedural starfield, tunnel environments, 
 - **Data:** PostgreSQL, MongoDB, MySQL
 - **Infrastructure:** AWS, Terraform, Docker, GitLab CI/CD
 - **Other:** Three.js, Obsidian, Ollama
-
-## Also in progress
-
-**[College website and CMS](https://github.com/SuryaDev87/ITM_Development_frontend)** — a collaborative development project involving a React frontend, FastAPI backend, PostgreSQL, and role-based content management. It is still in development.
 
 ## Contact
 
