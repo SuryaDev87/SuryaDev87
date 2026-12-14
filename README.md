@@ -1,67 +1,82 @@
 # Surya Dev Tiwari
 
-**I build software that turns ideas into working products.**
+I work on software projects across a few connected areas: developer tooling, AI-assisted workflows, web applications, and cloud-backed systems.
 
-I'm a software developer focused on backend engineering, full-stack applications, cloud infrastructure, and developer tools. I enjoy taking ownership of problems end to end: understanding the requirement, making architecture decisions, building the system, and improving it through iteration.
+Some of the problems I'm exploring:
+- How can a production bug be captured and reproduced without losing the context that caused it?
+- How can a personal assistant use tools and persistent memory while keeping the user in control?
+- How can website changes be filtered into useful signals instead of more noise?
 
-I value clear engineering, practical execution, and products that solve real problems.
+Those questions show up in the projects below.
 
-## What I'm building
+## Selected work
+
+### [Bug Time Machine](https://github.com/SuryaDev87/bug-time-machine)
+**Reproduce production failures with the context that caused them.**
+
+A debugging platform in development: an Express SDK captures failed API requests, redacts sensitive fields, and sends structured events to an ingestion API. A dashboard and local replay CLI are planned parts of the workflow.
+
+**Stack:** Node.js · TypeScript · Express · Next.js · AWS (planned)
+
+### [Orbit](https://github.com/SuryaDev87/Orbit)
+**A personal AI operating layer.**
+
+A modular assistant built around a model router, persistent Markdown/Obsidian memory, a tool system, and permission levels for actions. It supports cloud model providers and local Ollama integration.
+
+**Stack:** TypeScript · Node.js · OpenAI · Gemini · Ollama · Obsidian
 
 ### [Radar](https://github.com/SuryaDev87/Radar)
-**Website intelligence and change-monitoring platform**
+**Website monitoring built around useful signals.**
 
-Building a focused monitoring platform that tracks websites, identifies meaningful changes, and turns them into actionable signals. The current work is centered on the product foundation and dashboard; backend and monitoring services are being developed incrementally.
+A product in early development for tracking selected websites, detecting changes, and helping users focus on updates that matter. The dashboard foundation is underway; the monitoring backend is planned.
 
-**Stack:** Next.js · TypeScript · Tailwind CSS · Python · FastAPI · PostgreSQL
+**Stack:** Next.js · TypeScript · Tailwind CSS · FastAPI (planned) · PostgreSQL (planned)
 
 ### [Cloud Compiler](https://github.com/SuryaDev87/aws-cloud-compiler)
-**Browser-based code execution**
+**A browser-based environment for running code.**
 
-A web code editor backed by a Java/Spring Boot service that runs Python, Java, and C++ programs through Docker containers.
+A React editor connected to a Spring Boot service that compiles and executes Python, Java, and C++ using Docker containers.
 
-**Stack:** React · Vite · Monaco Editor · Spring Boot · Docker · AWS
-
-### [Streamify](https://github.com/SuryaDev87/streamify78)
-**Real-time communication application**
-
-A full-stack application for language-learning communities, combining chat, video calls, user onboarding, and friend discovery.
-
-**Stack:** React · Node.js · Express · MongoDB · Stream Chat · Stream Video
+**Stack:** React · Vite · Monaco Editor · Java · Spring Boot · Docker
 
 ### [Roomform](https://github.com/SuryaDev87/roomform)
-**AI-assisted interior redesign**
+**AI-assisted interior redesign.**
 
-An application that transforms room photos into redesigned concepts, with style controls, before/after comparison, and a shareable gallery.
+A web application for generating room redesign concepts from uploaded photos, with style controls, before/after comparison, and a shareable gallery.
 
 **Stack:** Next.js · React · TypeScript · Tailwind CSS · Replicate · Vercel Blob
 
-## Engineering toolkit
+### [Streamify](https://github.com/SuryaDev87/streamify78)
+**Real-time communication for language-learning communities.**
 
-- **Languages:** Python, JavaScript, TypeScript, Java, C++
-- **Frontend:** React, Next.js, Vite, Tailwind CSS
-- **Backend:** FastAPI, Node.js, Express, Spring Boot, REST APIs
+A full-stack app combining onboarding, friend discovery, messaging, notifications, and video calling through Stream's SDKs.
+
+**Stack:** React · Node.js · Express · MongoDB · Stream Chat · Stream Video
+
+### [Nova-9: The Echo Protocol](https://github.com/SuryaDev87/nova-9-echo)
+**A neon-lit 3D space survival game.**
+
+A browser-based Three.js game with a procedural starfield, tunnel environments, player movement, hazards, combat systems, and post-processing effects.
+
+**Stack:** JavaScript · Three.js · Vite · WebGL
+
+## Tools I use
+
+- **Languages:** TypeScript, JavaScript, Python, Java, C++
+- **Web:** React, Next.js, Node.js, Express, FastAPI
 - **Data:** PostgreSQL, MongoDB, MySQL
-- **Cloud & infrastructure:** AWS, Terraform, Docker, GitLab CI/CD
-- **Foundations:** Data structures and algorithms, OOP, DBMS, operating systems, computer networks
+- **Infrastructure:** AWS, Terraform, Docker, GitLab CI/CD
+- **Other:** Three.js, Obsidian, Ollama
 
-## Beyond code
+## Also in progress
 
-- I enjoy taking initiative, coordinating work, and moving projects from idea to implementation.
-- Gwalior Nodal Centre Zonal Chess Champion — 2026.
-- Currently focused on deeper software engineering, open-source contributions, and building products with real users in mind.
+**[College website and CMS](https://github.com/SuryaDev87/ITM_Development_frontend)** — a collaborative development project involving a React frontend, FastAPI backend, PostgreSQL, and role-based content management. It is still in development.
 
-## Other work
+## Contact
 
-**[College website and CMS project](https://github.com/SuryaDev87/ITM_Development_frontend) — in development**
-
-Contributing to a full-stack college website/CMS project. The work includes a React frontend, FastAPI services, PostgreSQL, and role-based content management. This is an active development project, not a production launch.
-
-## Connect
-
-- **Email:** [suryadevt08@gmail.com](mailto:suryadevt08@gmail.com)
-- **GitHub:** [@SuryaDev87](https://github.com/SuryaDev87)
+- [Email](mailto:suryadevt08@gmail.com)
+- [GitHub](https://github.com/SuryaDev87)
 
 ---
 
-*Build with intent. Take ownership. Keep improving.*
+Chess away from the terminal: Gwalior Nodal Centre Zonal Champion, 2026.
